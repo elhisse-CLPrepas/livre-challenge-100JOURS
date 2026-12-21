@@ -1,0 +1,1 @@
+const printButton=document.getElementById('print-book');printButton.hidden=false;printButton.addEventListener('click',()=>window.print());

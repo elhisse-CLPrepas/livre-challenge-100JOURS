@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05142d">
+<meta name="description" content="Le livre du Challenge 100 jours LN-IA, relance d’automne 2026. Parcourez les 7 modules et 28 séances en affiches commentées. Préparez votre premier livrable vérifié et votre portfolio.">
+<title>Le livre du Challenge 100 jours · LN-IA · Automne 2026</title>
+<link rel="preload" as="image" href="assets/livre.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol viewBox="0 0 24 24" id="i-book"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></symbol>
+<symbol viewBox="0 0 24 24" id="i-grid"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol viewBox="0 0 24 24" id="i-note"><rect x="5" y="2" width="15" height="20" rx="2"/><path d="M3 7h4M3 12h4M3 17h4M10 8h6m-6 4h5"/></symbol>
+<symbol viewBox="0 0 24 24" id="i-mark"><path d="M5 21V4q0-1 1-1h12q1 0 1 1v17l-7-5z"/></symbol>
+<symbol viewBox="0 0 24 24" id="i-zoom"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+<symbol viewBox="0 0 24 24" id="i-close"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol viewBox="0 0 24 24" id="i-save"><path d="M4 3h13l4 4v14H3V3zm3 0v7h9V3M7 21v-7h10v7"/></symbol>
+<symbol viewBox="0 0 24 24" id="i-copy"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+<symbol viewBox="0 0 24 24" id="i-list"><path d="M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1"/></symbol>
+<symbol viewBox="0 0 24 24" id="i-menu"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+</svg>
+<a class="skip" href="#livre">Aller au livre</a>
+<header><div class="wrap bar">
+<a href="#accueil" class="brand" aria-label="LN-IA · Le livre du Challenge, accueil"><img src="assets/marque.webp" width="130" height="65" alt="LN-IA"><span>Le livre du Challenge</span></a>
+<nav id="nav" aria-label="Navigation principale"><a href="#sommaire">Sommaire</a><button data-gallery>Galerie des affiches</button><a href="#edition">L’édition</a></nav>
+<button class="notebook navy" data-notes><svg><use href="#i-note"/></svg>Mon carnet</button>
+<button class="icon menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg><use href="#i-menu"/></svg></button>
+</div></header>
+<main>
+<section class="hero" id="accueil">
+<img class="art" src="assets/livre.webp" fetchpriority="high" alt="">
+<div class="wrap hero-inner">
+<p class="tag">Relance d’automne 2026</p>
+<h1>100 jours pour<br>produire <em>avec l’IA</em></h1>
+<p class="lead">Du premier besoin au portfolio final, explorez les 7 modules et les 28 séances du Challenge en 35 affiches commentées.</p>
+<div class="actions"><a class="btn gold" href="#M01" id="start"><svg><use href="#i-book"/></svg><span>Lire le module 01</span></a><button class="btn clear" data-gallery="seance"><svg><use href="#i-grid"/></svg>Les 28 séances</button></div>
+<a class="integral-link" href="livre-integral.html">Lire le livre intégral et l’imprimer</a>
+<p class="author">Par le Prof. Abderrahman EL HISSE</p>
+</div>
+</section>
+<div class="wrap reading" id="livre">
+<aside id="sommaire"><div class="aside-top"><h2>Sommaire</h2><button id="toggle-index" aria-controls="index" aria-expanded="false">Afficher</button></div>
+<div id="index"><nav id="modules" aria-label="Les sept modules"></nav></div>
+</aside>
+<section class="chapter" id="page" aria-labelledby="title">
+<div class="page-bar"><p id="chapter" class="tag"></p><div class="pages"><button id="prev" aria-label="Page précédente">Préc.</button><span id="position" aria-live="polite"></span><button id="next" aria-label="Page suivante">Suiv.</button></div></div>
+<h2 id="title" tabindex="-1"></h2>
+<div class="spread">
+<div class="visual">
+<button id="zoom" aria-label="Agrandir l’affiche"><img id="poster" src="assets/module-01.webp" alt=""><span class="expand"><svg><use href="#i-zoom"/></svg></span></button>
+<div class="tools"><a id="download" download><svg><use href="#i-save"/></svg>Télécharger</a><button id="share"><svg><use href="#i-copy"/></svg>Copier le lien</button></div>
+</div>
+<article>
+<p id="description"></p>
+<p id="editorial-note" class="editorial-note" hidden></p>
+<div class="goal"><h3 id="goal-title">À produire</h3><p id="production"></p></div>
+<div id="exercise"></div>
+<div id="session-links"></div>
+<button class="btn navy" data-notes><svg><use href="#i-note"/></svg><span id="notes-caption">Préparer mon portfolio</span></button>
+</article>
+</div>
+<div id="practice"></div>
+<div class="end"><button id="previous">Page précédente</button><button id="forward"></button></div>
+<details id="about"><summary>Source et version de l’affiche</summary><p id="source"></p></details>
+</section>
+</div>
+<section id="edition"><div class="wrap editorial"><div><p class="tag">L’édition</p><h2>Le livre du Challenge<br><em>100 jours</em></h2><p>Prof. Abderrahman EL HISSE<br>Laboratoire Numérique IA · 21 décembre 2026</p></div>
+<div><p>Chaque chapitre réunit une affiche de module et quatre affiches de séance. Les 28 affiches des séances sont celles sélectionnées dans les dossiers des ateliers. Les commentaires expliquent les objectifs et les productions attendues ; ils ne sont pas une transcription des images.</p>
+<p>Certains supports du Module 05 sont repris de l’édition d’été. Leurs dates imprimées ne désignent pas les ateliers d’automne. Une note accompagne les pages concernées.</p>
+<p>Pour le Module 01, retrouvez aussi <a href="assets/affiches/m01.webp" target="_blank" rel="noopener">l’affiche initiale de Mme Valérie</a>. Le Module 04 reprend le parcours d’automne, du guide au message corrigé.</p>
+<p>Utilisez le carnet pour documenter vos essais. La validation de vos productions se fait avec le formateur.</p>
+<p><a href="livre-integral.html">Lire ou imprimer les 35 pages du livre</a></p>
+<a href="catalogue.json" download>Télécharger le catalogue de l’édition web (JSON)</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>LN-IA · Apprendre en produisant.</span><a href="#accueil">Retour au début</a></div></footer>
+<dialog id="gallery" aria-labelledby="gallery-title">
+<div class="modal-head"><h2 id="gallery-title">Galerie des affiches</h2><button class="icon" data-close aria-label="Fermer la galerie"><svg><use href="#i-close"/></svg></button></div>
+<div class="filters"><input type="search" id="search" placeholder="Rechercher une séance, un titre…" aria-label="Rechercher dans le livre"><select id="kind" aria-label="Choisir les séances ou les modules"><option value="seance">Les 28 séances</option><option value="module">Les 7 modules</option><option value="">Toutes les affiches</option></select><select id="filter" aria-label="Filtrer par module"><option value="">Tous les modules</option></select><button id="clear-filters">Réinitialiser</button><span id="results" role="status"></span></div>
+<div id="tiles"></div>
+</dialog>
+<dialog id="lightbox" aria-label="Affiche agrandie"><div class="modal-head"><span id="lb-caption"></span><button id="plus">Taille réelle</button><button data-close class="icon" aria-label="Fermer l’affiche"><svg><use href="#i-close"/></svg></button></div><div id="canvas"><img id="large" alt=""></div></dialog>
+<dialog id="notes" aria-labelledby="notes-title"><div class="modal-head"><h2 id="notes-title">Mon carnet</h2><button class="icon" data-close aria-label="Fermer le carnet"><svg><use href="#i-close"/></svg></button></div>
+<div class="note-body"><label for="which">Chapitre du carnet</label><select id="which"></select><p id="local"></p><div id="fields"></div>
+<div class="actions"><button class="btn navy" id="export">Exporter ce chapitre</button><button class="btn secondary" id="all">Exporter le carnet</button></div>
+<p id="status" aria-live="polite"></p></div></dialog>
+<dialog id="fallback" aria-label="Lien vers la page"><div class="modal-head"><h2>Copiez ce lien</h2><button class="icon" data-close aria-label="Fermer"><svg><use href="#i-close"/></svg></button></div><input type="text" readonly id="url" aria-label="Lien de la page"></dialog>
+<noscript><a href="livre-integral.html">Lire les 35 pages du livre sans JavaScript.</a></noscript>
+<script src="catalogue.js"></script><script src="app.js"></script>
+</body></html>

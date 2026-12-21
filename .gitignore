@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+.aws/
+
+# Copies originales et archives volumineuses
+/affiches/
+/verification/planche-*.jpg
+*.zip
+
+# Fichiers temporaires
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
