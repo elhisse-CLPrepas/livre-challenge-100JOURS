@@ -52,7 +52,7 @@ Pour un aperçu HTTP facultatif : `python -m http.server 5188 --directory dist`.
 
 Ce dossier est isolé des ateliers. Le dépôt du Site reçoit le code, les 35 affiches optimisées pour le web et le catalogue. Les copies originales et la planche de contrôle restent dans la collection locale et son archive ZIP ; elles sont exclues du dépôt distant pour limiter le transfert. `dist/` est la racine de publication. La configuration Sites est conservée dans `.openai/hosting.json`. Aucun compte, service IA ou clé API n’est nécessaire au lecteur.
 
-Le dépôt Git local utilise la branche `main`. Le dossier `dist/` est versionné pour conserver un site directement consultable. Les environnements Python, secrets locaux, copies originales et archives ZIP sont exclus par `.gitignore`. La configuration `.openai/hosting.json` n’est pas présente dans cette copie ; aucun dépôt distant n’est configuré lors de son initialisation locale.
+Le dépôt Git local utilise la branche `main`. Le dossier `dist/` est versionné pour conserver un site directement consultable. Les environnements Python, secrets locaux, copies originales et archives ZIP sont exclus par `.gitignore`. La configuration `.openai/hosting.json` n’est pas présente dans cette copie ; le distant GitHub est configuré après son initialisation locale.
 
 ## Édition web revue du 21 décembre 2026
 
@@ -75,3 +75,19 @@ Le catalogue historique dans catalogue/ reste la référence pour les 35 sources
 - Origine des affiches et distinction entre synthèse de présentation et texte imprimé précisées.
 
 La recette visuelle bureau/mobile n’a pas pu être menée : l’accès aux éléments du navigateur Windows a expiré. Les contrôles de fichiers et les essais de logique du lecteur sont consignés dans `verification/`.
+
+## GitHub et GitHub Pages
+
+Le distant `origin` pointe vers [elhisse-CLPrepas/livre-challenge-100JOURS](https://github.com/elhisse-CLPrepas/livre-challenge-100JOURS).
+
+Adresse du livre : [elhisse-clprepas.github.io/livre-challenge-100JOURS/](https://elhisse-clprepas.github.io/livre-challenge-100JOURS/).
+
+Le workflow `.github/workflows/pages.yml` vérifie le livre puis publie uniquement `dist/` à chaque envoi sur `main`. Il peut aussi être lancé manuellement depuis l’onglet **Actions**. Dans **Settings → Pages**, la source de publication est **GitHub Actions**. Les ressources utilisent des chemins relatifs compatibles avec le sous-dossier du projet.
+
+Pour publier une mise à jour après un commit local :
+
+```powershell
+git push origin main
+```
+
+Les notes du carnet restent propres au navigateur et à l’adresse du site : un carnet enregistré sur une autre adresse doit être exporté séparément.
