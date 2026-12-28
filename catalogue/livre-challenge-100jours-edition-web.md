@@ -26,6 +26,8 @@ Partez d’une difficulté que vous rencontrez dans votre activité. Décrivez l
 
 Source : `ATELIERS-MODULE-01/Atelier-séance-01_25_SEPTEMBRE_2026/affiches-seance01/visuel-01-ouverture-seance-01-v3.png`
 
+[Ouvrir la ressource S01](https://elhisse-clprepas.github.io/atelier-seance-01-ln-ia/)
+
 ## S02 · Objectif personnel et autonomie numérique
 
 ![Séance 02](../dist/assets/affiches/s02.webp)
@@ -35,6 +37,8 @@ Fixez un objectif que vous pourrez vérifier. Dans l’exemple fictif de Nadia, 
 **Production attendue :** Un objectif personnel, trois livrables classés par priorité et un indicateur de progression.
 
 Source : `ATELIERS-MODULE-01/Atelier-séance-02_28_SEPTEMBRE_2026/Affiche-présentation-séance-02-module01.png`
+
+[Ouvrir la ressource S02](https://elhisse-clprepas.github.io/Atelier-seance-02-ln-ia/)
 
 ## S03 · IA et production moderne
 
@@ -46,6 +50,10 @@ Dressez votre carte des usages. Par exemple, l’IA propose un planning, mais vo
 
 Source : `ATELIERS-MODULE-01/Atelier-séance-03_02_OCTOBRE_2026/atelier-seance-03-02-OCTOBRE-2026/Séance 03 _ IA et production moderne.png`
 
+[Ouvrir la ressource S03](https://elhisse-clprepas.github.io/Atelier-seance-03-ln-ia/)
+
+[Ouvrir la ressource S03](https://elhisse-clprepas.github.io/mini-site-seance-03-challenge-automne-2026/)
+
 ## S04 · Produire, contrôler, s’engager
 
 ![Séance 04](../dist/assets/affiches/s04.webp)
@@ -55,6 +63,10 @@ Appliquez une consigne à votre projet. Comparez le résultat à votre besoin in
 **Production attendue :** Un premier livrable corrigé, le prompt exécuté, une preuve datée et un engagement pour la suite.
 
 Source : `ATELIERS-MODULE-01/Atelier-séance-04_05_OCTOBRE_2026/atelier-seance-04-LN-IA/Atelier LN-IA _ produire, contrôler, s’engager.png`
+
+[Ouvrir la ressource S04](https://elhisse-clprepas.github.io/Atelier-seance-04-ln--ia/)
+
+[Ouvrir la ressource S04](https://elhisse-clprepas.github.io/atelier-seance-04-LN-IA-pratique/)
 
 ## M02 · Prompts et dialogue avec l’IA
 
@@ -76,6 +88,8 @@ Transformer une demande vague en consigne utile. L’affiche présente l’entr�
 
 Source : `ATELIERS-MODULE-02/atelier-seance-08-ln-in/public/assets/affiches/seance-05-bases-prompt.webp`
 
+[Ouvrir la ressource S05](https://elhisse-clprepas.github.io/atelier-seance05-ln-ia/)
+
 ## S06 · Prompt structuré
 
 ![Séance 06](../dist/assets/affiches/s06.webp)
@@ -85,6 +99,8 @@ Organiser le rôle, le contexte, la mission, les contraintes et le format de sor
 **Production attendue :** Prompt structuré et comparaison des réponses.
 
 Source : `ATELIERS-MODULE-02/atelier-seance-08-ln-in/public/assets/affiches/seance-06-prompt-structure.webp`
+
+[Ouvrir la ressource S06](https://elhisse-clprepas.github.io/atelier-seance06-ln-IA/)
 
 ## S07 · Prompt maître personnel
 
@@ -96,6 +112,8 @@ Construire une consigne réutilisable à partir de son profil, de ses objectifs 
 
 Source : `ATELIERS-MODULE-02/atelier-seance-08-ln-in/public/assets/affiches/seance-07-prompt-maitre.webp`
 
+[Ouvrir la ressource S07](https://elhisse-clprepas.github.io/atelier-seance-07-ln-ia/)
+
 ## S08 · Contrôle et validation des réponses
 
 ![Séance 08](../dist/assets/affiches/s08.webp)
@@ -105,6 +123,8 @@ Relire la réponse avec des critères explicites : exactitude, clarté, utilité
 **Production attendue :** Grille de contrôle et réponse corrigée.
 
 Source : `ATELIERS-MODULE-02/atelier-seance-08-ln-in/public/assets/affiches/seance-08-controle-validation.webp`
+
+[Ouvrir la ressource S08](https://elhisse-clprepas.github.io/atelier-seance-08-ln-ia/)
 
 ## M03 · Documents professionnels
 
@@ -126,6 +146,8 @@ Donner à un document une intention, un destinataire et un périmètre. La note 
 
 Source : `ATELIERS-MODULE-03/atelier-seance-12-ln-ia/affiches/Note de cadrage _ les 6 éléments essentiels.png`
 
+[Ouvrir la ressource S09](https://elhisse-clprepas.github.io/atelier-seance-09-ln-ia/)
+
 ## S10 · Fiche projet V1
 
 ![Séance 10](../dist/assets/affiches/s10.webp)
@@ -135,6 +157,8 @@ Passer de l’idée à un projet formulé : problème, public, promesse, livrabl
 **Production attendue :** Fiche projet V1.
 
 Source : `ATELIERS-MODULE-03/atelier-seance-12-ln-ia/affiches/Atelier LN-IA _ Fiche projet V1.png`
+
+[Ouvrir la ressource S10](https://elhisse-clprepas.github.io/atelier-seance-10-ln-ia/)
 
 ## S11 · Plan du guide pratique
 
@@ -146,6 +170,8 @@ Organiser les informations pour un lecteur précis. Le plan rend visible la prog
 
 Source : `ATELIERS-MODULE-03/atelier-seance-12-ln-ia/affiches/Plan du Guide Pratique — Séance 11.png`
 
+[Ouvrir la ressource S11](https://elhisse-clprepas.github.io/atelier-seance-11-ln-ia/)
+
 ## S12 · Guide professionnel V1 puis V2
 
 ![Séance 12](../dist/assets/affiches/s12.webp)
@@ -155,6 +181,8 @@ Assembler le guide, relire une première version et apporter une correction rée
 **Production attendue :** Guide V1, guide V2 et journal des corrections.
 
 Source : `ATELIERS-MODULE-03/atelier-seance-12-ln-ia/affiches/Séance 12 _ Guide du projet professionnel.png`
+
+[Ouvrir la ressource S12](https://elhisse-clprepas.github.io/atelier-seance-12-ln-ia/)
 
 ## M04 · Communication assistée
 
@@ -176,6 +204,8 @@ Extraire un fait sourcé du guide et l’adapter à un public et à une action. 
 
 Source : `ATELIERS-MODULE-04/Affiches-module04/Séance 13 _ du guide au message.png`
 
+[Ouvrir la ressource S13](https://elhisse-clprepas.github.io/atelier-seance-13-ln-ia/)
+
 ## S14 · Un message, trois variantes
 
 ![Séance 14](../dist/assets/affiches/s14.webp)
@@ -185,6 +215,8 @@ Comparer une version humaine et plusieurs formulations. La manipulation aide à 
 **Production attendue :** Versions comparées et choix argumenté.
 
 Source : `ATELIERS-MODULE-04/Affiches-module04/Séance 14 _ un message, trois variantes.png`
+
+[Ouvrir la ressource S14](https://elhisse-clprepas.github.io/atelier-seance-14-ln-ia/)
 
 ## S15 · Vérifier une règle
 
@@ -196,6 +228,8 @@ Prédire un résultat, essayer une règle et observer ses limites. Le candidat j
 
 Source : `ATELIERS-MODULE-04/Affiches-module04/Séance 15 _ vérifier une règle.png`
 
+[Ouvrir la ressource S15](https://elhisse-clprepas.github.io/atelier-seance-15-ln-ia/)
+
 ## S16 · Du notebook au message corrigé
 
 ![Séance 16](../dist/assets/affiches/s16.webp)
@@ -205,6 +239,8 @@ Exécuter le notebook, comparer les brouillons et décider d’une correction hu
 **Production attendue :** Notebook, message corrigé et preuve S16.
 
 Source : `ATELIERS-MODULE-04/Affiches-module04/Séance 16_Du notebook au message corrigé.png`
+
+[Ouvrir la ressource S16](https://elhisse-clprepas.github.io/atelier-seance-16-ln-ia/)
 
 ## M05 · Pages web simples et présence numérique
 
@@ -230,6 +266,8 @@ Repérer le rôle du HTML, du CSS et du JavaScript et observer la structure d’
 
 Source : `ATELIERS-MODULE-05/01-MODULE-05/04-AFFICHES/Affiche-présentation-séance-17.png`
 
+[Ouvrir la ressource S17](https://elhisse-clprepas.github.io/atelier-seance-17-ln-ia/)
+
 ## S18 · Manipuler : produire le mini-site V1
 
 ![Séance 18](../dist/assets/affiches/s18.webp)
@@ -241,6 +279,8 @@ Passer de ses sources à un pack mini-site. Le candidat précise son projet, pr�
 **Repère éditorial :** Support visuel historique repris pour les ateliers d’automne 2026. Les dates éventuellement imprimées sur cette affiche appartiennent à son édition d’origine.
 
 Source : `ATELIERS-MODULE-05/01-MODULE-05/04-AFFICHES/Affiche-presentation-séance-18.png`
+
+[Ouvrir la ressource S18](https://elhisse-clprepas.github.io/atelier-seance-18-ln-ia/)
 
 ## S19 · JSON local et préparation PWA
 
@@ -254,6 +294,10 @@ Explorer un fichier JSON local, observer les états de chargement et d’erreur,
 
 Source : `ATELIERS-MODULE-05/01-MODULE-05/04-AFFICHES/Affiche-presentation-séance-19.png`
 
+[Ouvrir la ressource S19](https://elhisse-clprepas.github.io/atelier-seance-19-ln-ia/)
+
+[Ouvrir la ressource S19](https://elhisse-clprepas.github.io/atelier-seance-19-v2/)
+
 ## S20 · Produire, contrôler et prouver
 
 ![Séance 20](../dist/assets/affiches/s20.webp)
@@ -265,6 +309,8 @@ Finaliser un projet testable et documenter les vérifications. L’affiche clôt
 **Repère éditorial :** Support visuel historique repris pour les ateliers d’automne 2026. Les dates éventuellement imprimées sur cette affiche appartiennent à son édition d’origine.
 
 Source : `ATELIERS-MODULE-05/01-MODULE-05/04-AFFICHES/Affiche-01-presentation-séance-20.png`
+
+[Ouvrir la ressource S20](https://elhisse-clprepas.github.io/atelier-seance-20-ln-ia/)
 
 ## M06 · Organisation, workflows et atelier numérique
 
@@ -286,6 +332,8 @@ Classer les productions dans une arborescence explicite et utiliser des noms de 
 
 Source : `ATELIERS-MODULE-06/AFFICHES/LN-IA-DESIGN-V2/02-seance-21-ln-ia-design-v2.png`
 
+[Ouvrir la ressource S21](https://elhisse-clprepas.github.io/atelier-seance-21-ln-ia/)
+
 ## S22 · Atelier VS Code / Codex
 
 ![Séance 22](../dist/assets/affiches/s22.webp)
@@ -295,6 +343,8 @@ Installer un cadre de travail où les demandes restent ciblées et les modificat
 **Production attendue :** Description de l’atelier et modification expliquée.
 
 Source : `ATELIERS-MODULE-06/AFFICHES/LN-IA-DESIGN-V2/03-seance-22-ln-ia-design-v2.png`
+
+[Ouvrir la ressource S22](https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/)
 
 ## S23 · Workflow simple
 
@@ -306,6 +356,8 @@ Décrire une suite de gestes reproductibles avec un point de contrôle et un ret
 
 Source : `ATELIERS-MODULE-06/AFFICHES/LN-IA-DESIGN-V2/04-seance-23-ln-ia-design-v2.png`
 
+[Ouvrir la ressource S23](https://elhisse-clprepas.github.io/atelier-seance-23-ln-ia/)
+
 ## S24 · Documentation du projet
 
 ![Séance 24](../dist/assets/affiches/s24.webp)
@@ -315,6 +367,8 @@ Rédiger un README qui permet à une autre personne de retrouver la page et d’
 **Production attendue :** README testé par un tiers et bilan M06.
 
 Source : `ATELIERS-MODULE-06/AFFICHES/LN-IA-DESIGN-V2/05-seance-24-ln-ia-design-v2.png`
+
+[Ouvrir la ressource S24](https://elhisse-clprepas.github.io/atelier-seance-24-ln-ia/)
 
 ## M07 · Portfolio final et validation
 
@@ -336,6 +390,10 @@ Choisir les pièces qui montrent une compétence et une progression. Chaque choi
 
 Source : `ATELIERS-MODULE-07/MODULE-07-Challenge-Automne/Affiches-M07/Affiche-presentation-seance-25-MODULE07.png`
 
+[Ouvrir la ressource S25](https://elhisse-clprepas.github.io/atelier-seance-25-ln-ia/)
+
+[Ouvrir la ressource S25](https://elhisse-clprepas.github.io/atelier-seance-25-module-07/)
+
 ## S26 · Assemblage du portfolio
 
 ![Séance 26](../dist/assets/affiches/s26.webp)
@@ -346,6 +404,10 @@ Construire un parcours de lecture depuis un index jusqu’aux pièces et à leur
 
 Source : `ATELIERS-MODULE-07/MODULE-07-Challenge-Automne/Affiches-M07/Affiche-presentation-seance-26-Module07.png`
 
+[Ouvrir la ressource S26](https://elhisse-clprepas.github.io/atelier-seance-26-ln-ia/)
+
+[Ouvrir la ressource S26](https://elhisse-clprepas.github.io/mini-site-seance-26-ln-ia/)
+
 ## S27 · Pitch de progression
 
 ![Séance 27](../dist/assets/affiches/s27.webp)
@@ -355,6 +417,8 @@ Présenter brièvement son parcours en ouvrant une preuve au bon moment. La séa
 **Production attendue :** Pitch rédigé, durée mesurée et retour d’auditeur.
 
 Source : `ATELIERS-MODULE-07/MODULE-07-Challenge-Automne/Affiches-M07/affiche-presentation-seance-27-pitch-portfolio-ln-ia.png`
+
+[Ouvrir la ressource S27](https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/)
 
 ## S28 · Soutenance et validation finale
 

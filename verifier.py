@@ -62,6 +62,16 @@ book=(p/'dist/livre-integral.html').read_text(encoding='utf-8')
 for r in web:
     assert escape(r['commentaire']) in book and escape(r['production']) in book,r['id']
 
+workshops=json.loads((p/'catalogue/ateliers.json').read_text(encoding='utf-8'))
+assert json.loads((p/'dist/ateliers.json').read_text(encoding='utf-8'))==workshops
+assert json.loads((p/'dist/ateliers.js').read_text(encoding='utf-8').removeprefix('window.CHALLENGE_ATELIERS=').removesuffix(';'))==workshops
+assert len(workshops['sessions'])==27 and len(workshops['complements'])==6
+assert [r['session'] for r in workshops['sessions']]==list(range(1,28))
+assert sum(bool(r['url']) for r in workshops['sessions'])==26
+for r in workshops['sessions']+workshops['complements']:
+    if r['url']: assert r['url'] in book,'Lien absent du livre intégral : '+r['name']
+assert not workshops['sessions'][-1]['url'],'S27 ne doit pas annoncer un accès principal confirmé'
+
 report=f'''# Vérification de la collection et de l’édition web
 
 - 35 identifiants uniques dans les deux catalogues : 7 modules et 28 séances.
@@ -73,9 +83,9 @@ report=f'''# Vérification de la collection et de l’édition web
 - Les 35 images web sont décodables et accompagnées d’un commentaire et d’une production.
 - Livre intégral : 35 pages, mêmes commentaires et productions que le lecteur.
 - Ressources HTML et ancres locales présentes ; identifiants uniques.
+- Répertoire des ateliers synchronisé : 26 accès principaux et 6 compléments, également présents dans le livre intégral.
 
-Ce contrôle ne remplace pas une recette visuelle bureau/mobile. La consultation automatisée du navigateur Windows a échoué (délai d’accès aux éléments). Aucun résultat visuel non observé n’est déclaré conforme.
+Ce contrôle ne remplace pas une recette visuelle bureau/mobile. Le navigateur d’aperçu est indisponible (assistant de navigation introuvable). Aucun résultat visuel non observé n’est déclaré conforme.
 '''
-(p/'verification').mkdir(exist_ok=True)
 (p/'verification/controle.md').write_text(report,encoding='utf-8')
 print(f'Contrôles réussis : 35 pages web, 28 affiches de séance, livre intégral ; {available} originaux conformes.')

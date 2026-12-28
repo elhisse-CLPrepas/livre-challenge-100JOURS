@@ -1,0 +1,13 @@
+{
+  "name":"livre-challenge-100jours","version":"2.0.0","private":true,"type":"module",
+  "scripts":{
+    "content":"python edition.py",
+    "build":"npm run content && vite build",
+    "dev":"npm run build && node scripts/dev.mjs",
+    "preview":"vite preview --host 127.0.0.1 --port 5188",
+    "check":"python verifier.py && node --check dist/app.js",
+    "test":"node verification/lecteur.test.mjs && node verification/ateliers.test.mjs"
+  },
+  "engines":{"node":">=22.12.0"},
+  "devDependencies":{"vite":"7.3.8","happy-dom":"20.14.5"}
+}

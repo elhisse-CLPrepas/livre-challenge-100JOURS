@@ -25,7 +25,7 @@
 <a class="skip" href="#livre">Aller au livre</a>
 <header><div class="wrap bar">
 <a href="#accueil" class="brand" aria-label="LN-IA · Le livre du Challenge, accueil"><img src="assets/marque.webp" width="130" height="65" alt="LN-IA"><span>Le livre du Challenge</span></a>
-<nav id="nav" aria-label="Navigation principale"><a href="#sommaire">Sommaire</a><button data-gallery>Galerie des affiches</button><a href="#edition">L’édition</a></nav>
+<nav id="nav" aria-label="Navigation principale"><a href="#sommaire">Sommaire</a><a href="#ateliers">Les ateliers</a><button data-gallery>Les affiches</button></nav>
 <button class="notebook navy" data-notes><svg><use href="#i-note"/></svg>Mon carnet</button>
 <button class="icon menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg><use href="#i-menu"/></svg></button>
 </div></header>
@@ -38,6 +38,7 @@
 <p class="lead">Du premier besoin au portfolio final, explorez les 7 modules et les 28 séances du Challenge en 35 affiches commentées.</p>
 <div class="actions"><a class="btn gold" href="#M01" id="start"><svg><use href="#i-book"/></svg><span>Lire le module 01</span></a><button class="btn clear" data-gallery="seance"><svg><use href="#i-grid"/></svg>Les 28 séances</button></div>
 <a class="integral-link" href="livre-integral.html">Lire le livre intégral et l’imprimer</a>
+<a class="hero-workshop-link" href="#ateliers">Explorer les ateliers et leurs compléments</a>
 <p class="author">Par le Prof. Abderrahman EL HISSE</p>
 </div>
 </section>
@@ -59,6 +60,7 @@
 <div class="goal"><h3 id="goal-title">À produire</h3><p id="production"></p></div>
 <div id="exercise"></div>
 <div id="session-links"></div>
+<section id="atelier-context" class="atelier-context" aria-label="Accès aux ateliers associés"></section>
 <button class="btn navy" data-notes><svg><use href="#i-note"/></svg><span id="notes-caption">Préparer mon portfolio</span></button>
 </article>
 </div>
@@ -67,6 +69,13 @@
 <details id="about"><summary>Source et version de l’affiche</summary><p id="source"></p></details>
 </section>
 </div>
+<section id="ateliers" class="workshops-section" aria-labelledby="workshops-title"><div class="wrap">
+<div class="workshops-heading"><div><p class="tag">LE CHALLENGE EN PRATIQUE</p><h2 id="workshops-title">De l’affiche<br><em>à l’atelier.</em></h2></div><p>Votre parcours d’automne, séance par séance. Ouvrez un atelier dans un nouvel onglet et revenez au livre pour noter votre progression.</p></div>
+<div class="workshop-guide"><span><b>01</b> Lire l’affiche</span><span><b>02</b> Ouvrir l’atelier</span><span><b>03</b> Produire et vérifier</span><span><b>04</b> Garder une preuve</span></div>
+<div class="workshop-filters"><label>Rechercher<input id="workshop-search" type="search" placeholder="Séance, thème ou ressource…"></label><label>Module<select id="workshop-module"><option value="">Tous les modules</option></select></label><label>Ressources<select id="workshop-type"><option value="">Ateliers et compléments</option><option value="main">Ateliers principaux</option><option value="extra">Compléments associés</option></select></label><button id="workshop-reset">Réinitialiser</button></div>
+<p id="workshop-count" role="status"></p><div id="workshop-cards" class="workshop-cards"></div>
+<p class="workshop-footnote">Liens issus de l’inventaire du 28 décembre 2026. L’atelier principal S27 reste à confirmer ; sa démonstration est disponible. L’accès S28 n’est pas encore confirmé. <a href="ateliers.json" download>Télécharger le répertoire des liens</a>.</p>
+</div></section>
 <section id="edition"><div class="wrap editorial"><div><p class="tag">L’édition</p><h2>Le livre du Challenge<br><em>100 jours</em></h2><p>Prof. Abderrahman EL HISSE<br>Laboratoire Numérique IA · 21 décembre 2026</p></div>
 <div><p>Chaque chapitre réunit une affiche de module et quatre affiches de séance. Les 28 affiches des séances sont celles sélectionnées dans les dossiers des ateliers. Les commentaires expliquent les objectifs et les productions attendues ; ils ne sont pas une transcription des images.</p>
 <p>Certains supports du Module 05 sont repris de l’édition d’été. Leurs dates imprimées ne désignent pas les ateliers d’automne. Une note accompagne les pages concernées.</p>
@@ -88,5 +97,5 @@
 <p id="status" aria-live="polite"></p></div></dialog>
 <dialog id="fallback" aria-label="Lien vers la page"><div class="modal-head"><h2>Copiez ce lien</h2><button class="icon" data-close aria-label="Fermer"><svg><use href="#i-close"/></svg></button></div><input type="text" readonly id="url" aria-label="Lien de la page"></dialog>
 <noscript><a href="livre-integral.html">Lire les 35 pages du livre sans JavaScript.</a></noscript>
-<script src="catalogue.js"></script><script src="app.js"></script>
+<script src="catalogue.js"></script><script src="ateliers.js"></script><script src="app.js"></script>
 </body></html>

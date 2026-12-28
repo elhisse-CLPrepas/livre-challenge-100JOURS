@@ -9,5 +9,6 @@
 - Les 35 images web sont décodables et accompagnées d’un commentaire et d’une production.
 - Livre intégral : 35 pages, mêmes commentaires et productions que le lecteur.
 - Ressources HTML et ancres locales présentes ; identifiants uniques.
+- Répertoire des ateliers synchronisé : 26 accès principaux et 6 compléments, également présents dans le livre intégral.
 
-Ce contrôle ne remplace pas une recette visuelle bureau/mobile. La consultation automatisée du navigateur Windows a échoué (délai d’accès aux éléments). Aucun résultat visuel non observé n’est déclaré conforme.
+Ce contrôle ne remplace pas une recette visuelle bureau/mobile. Le navigateur d’aperçu est indisponible (assistant de navigation introuvable). Aucun résultat visuel non observé n’est déclaré conforme.

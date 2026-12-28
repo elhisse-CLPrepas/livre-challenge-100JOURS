@@ -91,3 +91,37 @@ git push origin main
 ```
 
 Les notes du carnet restent propres au navigateur et à l’adresse du site : un carnet enregistré sur une autre adresse doit être exporté séparément.
+
+## Ateliers cliquables et navigation Vite — 28 décembre 2026
+
+Le livre propose désormais un accès contextualisé aux ateliers : boutons dorés en relief 3D avec reflet unique au survol ou au focus, compléments associés à chaque séance, et répertoire filtrable accessible par `#ateliers`. Les liens externes s’ouvrent dans un nouvel onglet pour conserver la place de lecture et le carnet. Les animations sont désactivées avec `prefers-reduced-motion`.
+
+L’inventaire distingue 26 ateliers confirmés, 6 compléments et l’atelier principal S27 non confirmé. La démonstration S27 dispose de son propre accès. Le livre n’attribue pas de lien de finale d’automne S28 sans confirmation.
+
+### Travailler avec Vite
+
+Avec Node.js 22.12+ ou 24, et Python avec Pillow :
+
+```powershell
+npm.cmd ci
+npm.cmd run dev
+```
+
+Le serveur Vite utilise `http://127.0.0.1:5188/`. Les sources du lecteur et des styles sont dans `src/`. La commande de développement reconstruit ces sources et recharge les fichiers servis. Le lecteur HTML et les ressources portables restent dans `dist/`.
+
+```powershell
+npm.cmd run build
+npm.cmd run check
+npm.cmd test
+npm.cmd run preview
+```
+
+Vite produit un script classique IIFE et un CSS autonome pour conserver l’ouverture locale par double-clic, les chemins relatifs et la compatibilité GitHub Pages / Sites. Le carnet conserve sa clé de stockage existante.
+
+### Mettre à jour les liens
+
+`integrer-liens.py` lit `../liste-url-gh-pages-seances.md` lorsqu’il est disponible et génère `catalogue/ateliers.json`, `dist/ateliers.json` et `dist/ateliers.js`. Dans un clone autonome, il réutilise le catalogue versionné. Les adresses non confirmées ne deviennent pas des boutons actifs. `edition.py` synchronise aussi les liens du livre intégral et de l’export Markdown.
+
+Le workflow GitHub Pages installe les dépendances, construit avec Vite, exécute les contrôles et publie `dist/`. Les originaux et les autres ateliers ne sont pas modifiés.
+
+Contrôles réalisés : construction Vite, intégrité des 35 affiches, correspondance de chaque accès avec sa séance, recherche et filtres, carnet, navigation et export intégral. L’aperçu HTTP répond 200. Le contrôle visuel des effets n’a pas pu être mené : l’assistant navigateur est introuvable dans cette session.

@@ -1,0 +1,300 @@
+{
+  "source": "liste-url-gh-pages-seances.md",
+  "source_sha256": "185cf94c80bc0a6c535a9fa7edf38cb115be9828a157e971ee6b860bc4658c74",
+  "verified_on": "2026-12-28",
+  "sessions": [
+    {
+      "session": 1,
+      "module": 1,
+      "name": "atelier-seance-01-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-01-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-01-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Séance 01"
+    },
+    {
+      "session": 2,
+      "module": 1,
+      "name": "Atelier-seance-02-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/Atelier-seance-02-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/Atelier-seance-02-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Séance 02, module 01"
+    },
+    {
+      "session": 3,
+      "module": 1,
+      "name": "Atelier-seance-03-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/Atelier-seance-03-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/Atelier-seance-03-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · IA et production moderne"
+    },
+    {
+      "session": 4,
+      "module": 1,
+      "name": "Atelier-seance-04-ln--ia",
+      "repository": "https://github.com/elhisse-CLPrepas/Atelier-seance-04-ln--ia",
+      "url": "https://elhisse-clprepas.github.io/Atelier-seance-04-ln--ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Séance 04, module 01"
+    },
+    {
+      "session": 5,
+      "module": 2,
+      "name": "atelier-seance05-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance05-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance05-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Bases du prompt"
+    },
+    {
+      "session": 6,
+      "module": 2,
+      "name": "atelier-seance06-ln-IA",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance06-ln-IA",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance06-ln-IA/",
+      "status": "available",
+      "observation": "HTTP 200 · Prompt structuré"
+    },
+    {
+      "session": 7,
+      "module": 2,
+      "name": "atelier-seance-07-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-07-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-07-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Prompt maître personnel"
+    },
+    {
+      "session": 8,
+      "module": 2,
+      "name": "atelier-seance-08-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-08-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-08-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Contrôler, corriger, valider"
+    },
+    {
+      "session": 9,
+      "module": 3,
+      "name": "atelier-seance-09-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-09-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-09-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Note de cadrage"
+    },
+    {
+      "session": 10,
+      "module": 3,
+      "name": "atelier-seance-10-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-10-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-10-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Fiche projet V1"
+    },
+    {
+      "session": 11,
+      "module": 3,
+      "name": "atelier-seance-11-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-11-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-11-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Plan de guide pratique"
+    },
+    {
+      "session": 12,
+      "module": 3,
+      "name": "atelier-seance-12-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-12-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-12-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Guide pratique V1 et V2"
+    },
+    {
+      "session": 13,
+      "module": 4,
+      "name": "atelier-seance-13-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-13-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-13-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Du guide au message"
+    },
+    {
+      "session": 14,
+      "module": 4,
+      "name": "atelier-seance-14-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-14-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-14-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Un message, trois variantes"
+    },
+    {
+      "session": 15,
+      "module": 4,
+      "name": "atelier-seance-15-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-15-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-15-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Que vérifie une règle ?"
+    },
+    {
+      "session": 16,
+      "module": 4,
+      "name": "atelier-seance-16-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-16-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-16-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Du notebook au message corrigé"
+    },
+    {
+      "session": 17,
+      "module": 5,
+      "name": "atelier-seance-17-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-17-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-17-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Fondations du Web"
+    },
+    {
+      "session": 18,
+      "module": 5,
+      "name": "atelier-seance-18-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-18-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-18-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · De mes sources à mon pack mini-site"
+    },
+    {
+      "session": 19,
+      "module": 5,
+      "name": "atelier-seance-19-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-19-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-19-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · JSON local et préparation PWA"
+    },
+    {
+      "session": 20,
+      "module": 5,
+      "name": "atelier-seance-20-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-20-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-20-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Correction V2 et clôture du module 05"
+    },
+    {
+      "session": 21,
+      "module": 6,
+      "name": "atelier-seance-21-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-21-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-21-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Organiser son projet numérique"
+    },
+    {
+      "session": 22,
+      "module": 6,
+      "name": "atelier-seance-22-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-22-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-22-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Atelier S22 V2"
+    },
+    {
+      "session": 23,
+      "module": 6,
+      "name": "atelier-seance-23-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-23-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-23-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Approfondir Git et GitHub"
+    },
+    {
+      "session": 24,
+      "module": 6,
+      "name": "atelier-seance-24-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-24-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-24-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Produire, contrôler et prouver"
+    },
+    {
+      "session": 25,
+      "module": 7,
+      "name": "atelier-seance-25-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-25-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-25-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Sélectionner les preuves de sa progression"
+    },
+    {
+      "session": 26,
+      "module": 7,
+      "name": "atelier-seance-26-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-26-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-26-ln-ia/",
+      "status": "available",
+      "observation": "HTTP 200 · Portfolio professionnel"
+    },
+    {
+      "session": 27,
+      "module": 7,
+      "name": "atelier-seance-27-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-27-ln-ia",
+      "url": "",
+      "status": "unconfirmed",
+      "observation": "Non confirmé : adresse configurée en HTTP 404"
+    }
+  ],
+  "complements": [
+    {
+      "session": 3,
+      "module": 1,
+      "name": "mini-site-seance-03-challenge-automne-2026",
+      "repository": "https://github.com/elhisse-CLPrepas/mini-site-seance-03-challenge-automne-2026",
+      "url": "https://elhisse-clprepas.github.io/mini-site-seance-03-challenge-automne-2026/",
+      "observation": "Ressources pédagogiques complémentaires d’automne"
+    },
+    {
+      "session": 4,
+      "module": 1,
+      "name": "atelier-seance-04-LN-IA-pratique",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-04-LN-IA-pratique",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-04-LN-IA-pratique/",
+      "observation": "Pack pratique du 5 octobre 2026"
+    },
+    {
+      "session": 19,
+      "module": 5,
+      "name": "atelier-seance-19-v2",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-19-v2",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-19-v2/",
+      "observation": "Approfondissement PWA, édition du 27 novembre 2026"
+    },
+    {
+      "session": 25,
+      "module": 7,
+      "name": "atelier-seance-25-module-07",
+      "repository": "https://github.com/elhisse-CLPrepas/atelier-seance-25-module-07",
+      "url": "https://elhisse-clprepas.github.io/atelier-seance-25-module-07/",
+      "observation": "Autre portail pédagogique de sélection des preuves"
+    },
+    {
+      "session": 26,
+      "module": 7,
+      "name": "mini-site-seance-26-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/mini-site-seance-26-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/mini-site-seance-26-ln-ia/",
+      "observation": "Socle distinct ; son README décrit un contenu pédagogique incomplet et un statut à valider"
+    },
+    {
+      "session": 27,
+      "module": 7,
+      "name": "demonstration-pitch-s27-ln-ia",
+      "repository": "https://github.com/elhisse-CLPrepas/demonstration-pitch-s27-ln-ia",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/",
+      "observation": "Démonstration indépendante P07 : pitch S27"
+    }
+  ]
+}
